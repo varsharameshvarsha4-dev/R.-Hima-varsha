@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hima Varsha - Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <img src="https://i.postimg.cc/GpJnxvwB/IMG-3002.jpg" alt="Profile Picture">
+
+    <h1>Hima Varsha</h1>
+
+    <p>📞 0786342186 | ✉️ varsha@gmail.com</p>
+
+  </header>
+
+  <section>
+
+    <h2>Objective</h2>
+
+    <p>Experienced in Web Development, skilled in HTML, CSS, and Python.</p>
